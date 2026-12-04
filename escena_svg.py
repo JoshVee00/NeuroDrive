@@ -1,11 +1,11 @@
 import random
 
 MENSAJES_CELULAR = [
-    {"app": "WhatsApp", "remitente": "Batsy Mecanico", "texto": "Tengo casa sola, vienes❤️?"},
-    {"app": "Instagram", "remitente": "@Robetshyy67", "texto": "Estoy bien voladote"},
+    {"app": "WhatsApp", "remitente": "Compañero Lab", "texto": "¿Ya subiste tu parte a GitHub?"},
+    {"app": "Correo", "remitente": "Docente", "texto": "Recordatorio: presentación hoy"},
     {"app": "Mensaje SMS", "remitente": "Banco", "texto": "Consumo aprobado por $12.50 USD"},
-    {"app": "WhatsApp", "remitente": "Grupo Proyectados", "texto": "Amoooooor es tan corto el cariño..."},
-    {"app": "Alerta Sistema", "remitente": "Batería", "texto": "Queda 67% de batería restante"}
+    {"app": "WhatsApp", "remitente": "Mamá", "texto": "¿A qué hora llegas a la casa?"},
+    {"app": "Alerta Sistema", "remitente": "Batería", "texto": "Queda 15% de batería restante"}
 ]
 
 
